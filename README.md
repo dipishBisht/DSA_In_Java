@@ -16,11 +16,13 @@ My journey of learning and practicing **Data Structures and Algorithms using Jav
 | [Day 8](./Day_8/README.md) | Leetcode Quesions | 3 |
 | [Day 9](./Day_9/README.md) | Recursion | 3 |
 | [Day 10](./Day_10/README.md) | Recursion | 2 |
+| [Day 11](./Day_11/README.md) | Leetcode Question, Linear Search | 2 |
+| [Day 12](./Day_12/README.md) | Selection & Insertion Sort | 2 |
 
 ## 📊 Overall Progress
 
-- **Days Completed:** 10
-- **Questions Solved:** 36
+- **Days Completed:** 12
+- **Questions Solved:** 40
 - **Language:** Java
 
 ## 🗂️ Topics Covered
@@ -33,6 +35,7 @@ My journey of learning and practicing **Data Structures and Algorithms using Jav
 - Nested Loop
 - Time & Space Complexity
 - Recursion
+- Searching and Sorting
 
 ## 🎯 Goal
 
