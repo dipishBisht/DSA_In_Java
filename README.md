@@ -18,11 +18,12 @@ My journey of learning and practicing **Data Structures and Algorithms using Jav
 | [Day 10](./Day_10/README.md) | Recursion | 2 |
 | [Day 11](./Day_11/README.md) | Leetcode Question, Linear Search | 2 |
 | [Day 12](./Day_12/README.md) | Selection & Insertion Sort | 2 |
+| [Day 13](./Day_13/README.md) | Bubble Sort & Binary Search | 2 |
 
 ## 📊 Overall Progress
 
-- **Days Completed:** 12
-- **Questions Solved:** 40
+- **Days Completed:** 13
+- **Questions Solved:** 42
 - **Language:** Java
 
 ## 🗂️ Topics Covered
