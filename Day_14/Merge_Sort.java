@@ -7,10 +7,8 @@ public class Merge_Sort {
 
         mergeSort(arr, 0, arr.length - 1);
 
-        int n = arr.length;
-        for (int i = 0; i < n; ++i)
-            System.out.print(arr[i] + " ");
-        System.out.println();
+        for (int i = 0; i < arr.length; ++i)
+            System.out.println(arr[i] + " ");
     }
 
     // + Function to sort array with merge sort
@@ -26,9 +24,15 @@ public class Merge_Sort {
         }
 
         /*
-         * In this, we have called mergeSort function 2 times, and merge function 1 times, 
-         * where the dividing the array (mergeSort) completexity is O(LOGN), and merging
-         * the array (merge) is O(N), and for 
+         * In this, we have called mergeSort function 2 times, and merge function 1
+         * times,where the dividing the array (mergeSort) completexity is O(LOGN), and
+         * merging the array (merge) is O(N), and for space complexity we have used an
+         * extra array during merging array.
+         * 
+         * So,
+         * 
+         * T.C -> O(NLOGN)
+         * S.C -> O(N)
          */
     }
 
